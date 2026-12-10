@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV | Dicky Maulana Noko Rizqia (Bahasa Indonesia)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 14mm 16mm;
+  }
+  :root {
+    --ink: #1C1B18;
+    --muted: #4E4A45;
+    --accent: #B53824;
+    --rule: #D6CFC3;
+    --bg-screen: #F4F1EA;
+    --paper: #FFFFFF;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg-screen);
+    font-size: 9.8pt;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .toolbar {
+    max-width: 210mm;
+    margin: 16px auto 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+    background: #EFEAE0;
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    font-size: 13px;
+  }
+  .toolbar a, .toolbar button {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 14px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .btn-back { color: var(--ink); border: 1px solid #767067; background: #FFFFFF; }
+  .btn-print { color: #FFFFFF; background: var(--accent); border: 1px solid var(--accent); }
+  .btn-lang { color: var(--ink); border: 1px solid #767067; background: transparent; }
+  .toolbar-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+  .sheet {
+    max-width: 210mm;
+    margin: 14px auto 32px;
+    background: var(--paper);
+    padding: 14mm 16mm;
+    border: 1px solid var(--rule);
+  }
+  header {
+    border-bottom: 1.5px solid var(--ink);
+    padding-bottom: 10px;
+    margin-bottom: 13px;
+  }
+  h1 {
+    font-family: 'Newsreader', Georgia, serif;
+    font-size: 22pt;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    color: var(--ink);
+  }
+  .role-line {
+    margin-top: 3px;
+    font-size: 10.4pt;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  .contact-grid {
+    margin-top: 7px;
+    font-size: 8.6pt;
+    color: var(--muted);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3px 14px;
+  }
+  .contact-grid a {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  section {
+    margin-bottom: 13px;
+  }
+  section:last-child { margin-bottom: 0; }
+
+  h2 {
+    font-size: 9pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 4px;
+    margin-bottom: 9px;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  .page-break-sec {
+    break-before: page;
+    page-break-before: always;
+  }
+  .deliverables-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 8.8pt;
+    margin-top: 6px;
+  }
+  .deliverables-table th, .deliverables-table td {
+    text-align: left;
+    padding: 5px 8px 5px 0;
+    border-bottom: 1px solid #ECE7DE;
+    vertical-align: top;
+  }
+  .deliverables-table th {
+    font-size: 8pt;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    font-weight: 700;
+  }
+  .deliverables-table tr { break-inside: avoid; }
+  .summary {
+    color: var(--ink);
+    font-size: 9.5pt;
+    line-height: 1.48;
+  }
+
+  .entry {
+    margin-bottom: 9px;
+    break-inside: avoid;
+  }
+  .entry:last-child { margin-bottom: 0; }
+  .entry-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .entry-title {
+    font-weight: 700;
+    font-size: 9.8pt;
+    color: var(--ink);
+  }
+  .entry-org {
+    font-weight: 500;
+    color: var(--muted);
+  }
+  .entry-date {
+    font-size: 8.6pt;
+    font-weight: 600;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  ul {
+    margin-top: 4px;
+    padding-left: 16px;
+  }
+  li {
+    margin-bottom: 3px;
+    color: var(--ink);
+  }
+  li strong { font-weight: 600; }
+  li a {
+    color: var(--ink);
+    text-decoration: underline;
+    text-decoration-color: var(--rule);
+  }
+
+  .skills-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9.1pt;
+  }
+  .skills-table tr {
+    border-bottom: 1px solid #ECE7DE;
+    break-inside: avoid;
+  }
+  .skills-table tr:last-child { border-bottom: none; }
+  .skills-table th {
+    text-align: left;
+    vertical-align: top;
+    width: 28%;
+    padding: 4.5px 10px 4.5px 0;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .skills-table td {
+    padding: 4.5px 0;
+    color: var(--muted);
+  }
+
+  .edu-list {
+    display: grid;
+    gap: 5px;
+  }
+  .edu-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    break-inside: avoid;
+  }
+  .edu-main { font-size: 9.3pt; }
+  .edu-main strong { font-weight: 700; }
+  .edu-sub { color: var(--muted); }
+
+  .archive-list {
+    margin-top: 2px;
+    padding-left: 16px;
+    font-size: 8.9pt;
+    color: var(--muted);
+  }
+  .archive-list a {
+    color: var(--ink);
+    word-break: break-all;
+  }
+
+  @media print {
+    body { background: #FFFFFF; }
+    .toolbar { display: none !important; }
+    .sheet {
+      margin: 0;
+      padding: 0;
+      border: none;
+      max-width: none;
+    }
+    a { text-decoration: none; border-bottom: none; }
+  }
+</style>
+</head>
+<body>
+  <div class="toolbar">
+    <a class="btn-back" href="/">Kembali ke kakdiko.web.id</a>
+    <div class="toolbar-actions">
+      <a class="btn-lang" href="/cv/en.html">English Version</a>
+      <a class="btn-lang" href="/cv/Dicky-Maulana-Noko-Rizqia-CV-ID.pdf" download>Unduh PDF</a>
+      <button type="button" class="btn-print" onclick="window.print()">Cetak / Simpan PDF</button>
+    </div>
+  </div>
+
+  <main class="sheet">
+    <header>
+      <h1>DICKY MAULANA NOKO RIZQIA</h1>
+      <div class="role-line">Creative Technologist &amp; Produser Visual Digital | Pendiri KakDiko Studio</div>
+      <div class="contact-grid">
+        <span>Jepara, Jawa Tengah, Indonesia (alamat lengkap &amp; telepon tersedia di versi PDF)</span>
+        <a href="mailto:hello@kakdiko.web.id">hello@kakdiko.web.id</a>
+        <a href="https://kakdiko.web.id">kakdiko.web.id</a>
+        <a href="https://www.behance.net/dickymnokori">behance.net/dickymnokori</a>
+        <a href="https://github.com/diko23">github.com/diko23</a>
+        <a href="https://fastwork.com/user/5our7o">fastwork.com/user/5our7o</a>
+        <span>IG: @dickynoko</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Ringkasan Profil</h2>
+      <p class="summary">
+        Mahasiswa Digital Business Innovation di Universitas Bina Nusantara (BINUS) sekaligus Creative Technologist independen di balik KakDiko Studio. Memadukan pengalaman 3 tahun di bidang kesekretariatan, manajemen administrasi, dan desain grafis dengan produksi visual komersial modern: iklan produk vertikal 9:16, pustaka motion loop, rekayasa alat kustom Google Flow (<code>flow-sdk</code>), serta deployment situs web statis di Cloudflare. Terbiasa menyusun pipeline produksi aset yang terukur, konsisten secara palet, dan siap distribusi pasar lokal maupun internasional.
+      </p>
+    </section>
+
+    <section>
+      <h2>Pengalaman Studio &amp; Proyek Teknologi Kreatif</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div><span class="entry-title">Pendiri &amp; Produser Kreatif</span> <span class="entry-org">| KakDiko Studio (Sistem Produksi Multi-Track Agy x Flow)</span></div>
+          <div class="entry-date">2025 hingga Sekarang</div>
+        </div>
+        <ul>
+          <li><strong>Produksi Video Iklan 9:16 &amp; Foto Produk Studio (Track 02):</strong> Memproduksi 3 iklan spesifikasi vertikal penuh (Sora Parfum, Lumiere Serum, Kala Kopi), showreel studio, dan foto packshot 2K dengan teknik penguncian frame awal/akhir; meluncurkan layanan komersial USD di <a href="https://fastwork.com/user/5our7o">Fastwork</a> serta mempublikasikan 7 proyek portofolio di <a href="https://www.behance.net/dickymnokori">Behance</a>.</li>
+          <li><strong>Rekayasa Custom Tools &amp; Web Deployment (Track 05):</strong> Merancang dan menerbitkan 7 alat kustom publik di Google Flow berbasis <code>flow-sdk</code> (<em>ListingForge US</em>, <em>UMKM 4-Ratio Studio</em>, <em>Cohesive Bundle Maker</em>, <em>LoopFrame Studio</em>, <em>CharacterForge Studio</em>, <em>CoverCraft Studio</em>, <em>CanvasForge Studio</em>) dengan arsitektur generasi 0 kredit, serta situs portofolio resmi di Cloudflare Pages (<a href="https://kakdiko.web.id">kakdiko.web.id</a>) dan GitHub Pages.</li>
+          <li><strong>Pustaka Motion Loop &amp; Sistem Audio-Visual (Track 03 &amp; 06):</strong> Membangun <em>Stillform Studio</em> (75 continuous loop 16:9 bertema arsitektur, korporat, dan alam dalam format MP4, WebM, dan WebP) serta <em>MONOGRAPH Visuals</em> (paket VJ Loop 20 klip, showreel Spotify Canvas 9:16, dan alat web interaktif <em>Spotify Canvas Safe-Zone Checker</em>).</li>
+          <li><strong>Sistem Aset Digital &amp; IP Edukasi Dwibahasa (Track 01 &amp; 04):</strong> Mengemas 7 bundel produk digital komersial (koleksi stiker 2K RGBA, 14 poster arsitektur 300 DPI, 25 file potong SVG berlapis) lengkap dengan 10 berkas metadata CSV microstock (Adobe Stock dan Freepik), serta lini Shorts edukasi dwibahasa EN/ID (<em>Clara's Syllabus</em> &amp; <em>Arthur's Field Notes</em>) bersama 6 paket belajar cetak Anki/fokus.</li>
+          <li><strong>Sistem Desain &amp; Standar Kualitas UI:</strong> Menyusun spesifikasi desain semantik (<code>DESIGN.md</code>) yang terverifikasi kontras WCAG AA, responsif seluler, dan bebas pola generik pada seluruh halaman web serta panel alat kreatif.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Ringkasan Karya Terpublikasi (Tautan Aktif)</h2>
+      <table class="deliverables-table">
+        <thead>
+          <tr>
+            <th style="width:26%">Track / Produk</th>
+            <th style="width:44%">Keluaran Utama</th>
+            <th style="width:30%">Referensi Aktif</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>KakDiko Commercial</strong></td>
+            <td>3 iklan spesifikasi 9:16, foto produk 2K, showreel</td>
+            <td><a href="https://fastwork.com/user/5our7o">fastwork.com/user/5our7o</a></td>
+          </tr>
+          <tr>
+            <td><strong>Flow Studio Suite (7)</strong></td>
+            <td>7 alat kustom <code>flow-sdk</code> 0 kredit siap remix</td>
+            <td><a href="https://kakdiko.web.id/#tools">kakdiko.web.id/#tools</a></td>
+          </tr>
+          <tr>
+            <td><strong>Stillform Studio</strong></td>
+            <td>75 continuous loop 16:9 (MP4 / WebM / WebP)</td>
+            <td><a href="https://stillform-studio-1yb.pages.dev">stillform-studio-1yb.pages.dev</a></td>
+          </tr>
+          <tr>
+            <td><strong>MONOGRAPH Visuals</strong></td>
+            <td>Paket VJ 20 klip + alat web Spotify Safe-Zone</td>
+            <td><a href="https://diko23.github.io/archival-craft-flow-studio/track-06-monograph/safe-zone-checker/">Safe-Zone Checker App</a></td>
+          </tr>
+          <tr>
+            <td><strong>Paper &amp; Ink Studio</strong></td>
+            <td>7 bundel ZIP aset digital + 10 CSV microstock</td>
+            <td><a href="https://www.behance.net/dickymnokori">behance.net/dickymnokori</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="page-break-sec">
+      <h2>Pengalaman Kepemimpinan Organisasi</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div><span class="entry-title">Sekretaris</span> <span class="entry-org">| PMH Pusat</span></div>
+          <div class="entry-date">2024 hingga 2025</div>
+        </div>
+        <ul>
+          <li>Mengelola dokumen resmi organisasi, pencatatan notulen rapat, serta tata arsip kesekretariatan secara tertib.</li>
+          <li>Menyusun laporan kegiatan berkala, data administrasi, serta kebutuhan desain grafis untuk publikasi organisasi.</li>
+          <li>Mengoordinasikan jadwal dan pelaksanaan program lintas divisi agar kegiatan berjalan sesuai target.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div><span class="entry-title">Sekretaris</span> <span class="entry-org">| PTM PMH Pusat</span></div>
+          <div class="entry-date">2023 hingga 2024</div>
+        </div>
+        <ul>
+          <li>Menyusun konsep administrasi, jadwal, dan dokumentasi rangkaian kegiatan tahunan <em>Muwadda'ah</em>.</li>
+          <li>Mendukung koordinasi teknis panitia dan kelancaran operasional pelaksanaan acara hingga tuntas.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div><span class="entry-title">Sekretaris</span> <span class="entry-org">| Qol'ah PIM</span></div>
+          <div class="entry-date">2022 hingga 2023</div>
+        </div>
+        <ul>
+          <li>Menyusun arsip kegiatan, pencatatan administrasi, dan laporan evaluasi rutin organisasi.</li>
+          <li>Mengevaluasi kinerja tim kerja serta pelaksanaan program sebagai dasar perbaikan siklus kegiatan berikutnya.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Keterampilan &amp; Perangkat Kerja</h2>
+      <table class="skills-table">
+        <tr>
+          <th>Produksi Visual &amp; Motion</th>
+          <td>Video Iklan Produk 9:16, Foto Packshot Studio 2K, Continuous Motion Loops (MP4/WebM/WebP), Storyboarding, Spotify Canvas, Otomasi Media FFmpeg</td>
+        </tr>
+        <tr>
+          <th>Sistem Desain &amp; Grafis</th>
+          <td>Figma (Variables, Mode Terang/Gelap, Auto Layout, Komponen), Spesifikasi Desain Semantik (DESIGN.md), CorelDRAW, Canva, Layered SVG &amp; Kemasan Cetak 300 DPI, Aksesibilitas WCAG AA</td>
+        </tr>
+        <tr>
+          <th>Teknologi Kreatif &amp; Web</th>
+          <td>Google Flow (flow-sdk, Nano Banana 3, Omni 1.2 Flash, Veo 3.1 Lite), HTML5, CSS3, JavaScript, Cloudflare Pages &amp; Email Routing, Git &amp; GitHub Pages, Python (Pillow / Otomasi)</td>
+        </tr>
+        <tr>
+          <th>Administrasi &amp; Operasional</th>
+          <td>Dokumentasi Organisasi, Notulensi Rapat, Koordinasi Lintas Divisi, Manajemen Data Spreadsheet (Microsoft Office &amp; Excel), Alur Metadata CSV Microstock</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Pendidikan</h2>
+      <div class="edu-list">
+        <div class="edu-row">
+          <div class="edu-main"><strong>Universitas Bina Nusantara (BINUS)</strong> <span class="edu-sub">| Digital Business Innovation</span></div>
+          <div class="entry-date">2025 hingga 2029</div>
+        </div>
+        <div class="edu-row">
+          <div class="edu-main"><strong>Pesantren Mathali'ul Huda Pusat</strong> <span class="edu-sub">| Pendidikan Keislaman</span></div>
+          <div class="entry-date">2019 hingga 2025</div>
+        </div>
+        <div class="edu-row">
+          <div class="edu-main"><strong>Perguruan Islam Mathali'ul Falah</strong> <span class="edu-sub">| Madrasah Aliyah (2021 hingga 2024) &amp; Diniyah Wustho (2019 hingga 2021)</span></div>
+          <div class="entry-date">2019 hingga 2024</div>
+        </div>
+        <div class="edu-row">
+          <div class="edu-main"><strong>MTs N 1 Jepara</strong> <span class="edu-sub">| Madrasah Tsanawiyah</span></div>
+          <div class="entry-date">2016 hingga 2019</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Bahasa &amp; Arsip Desain Grafis Sebelumnya</h2>
+      <p class="summary" style="margin-bottom:7px;"><strong>Bahasa:</strong> Bahasa Indonesia (Penutur Asli), Bahasa Inggris (Profesional Kerja, produksi komersial dan materi edukasi dwibahasa).</p>
+      <ul class="archive-list">
+        <li><strong>Desain &amp; Tata Letak Yearbook:</strong> <a href="https://drive.google.com/file/d/1Zj5vhpb2uZlpnzqB1yeNh-WMUPeR93cq/view?usp=drivesdk">drive.google.com/file/d/1Zj5vhpb2uZlpnzqB1yeNh-WMUPeR93cq</a></li>
+        <li><strong>Eksplorasi Desain Logo:</strong> <a href="https://drive.google.com/file/d/1heV_JSH5ZyJ8KsHupBg2NRLJlpoAYk5V/view?usp=drivesdk">drive.google.com/file/d/1heV_JSH5ZyJ8KsHupBg2NRLJlpoAYk5V</a></li>
+        <li><strong>Desain Feed Instagram:</strong> <a href="https://www.instagram.com/p/DAXzKkGPE0E/">instagram.com/p/DAXzKkGPE0E/</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
